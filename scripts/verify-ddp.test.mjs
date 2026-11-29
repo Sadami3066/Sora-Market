@@ -72,7 +72,7 @@ const buildZipBuffer = (rawEntries) => {
 
 const createSignedDdp = ({
   manifest = {
-    id: 'io.github.whywood.superpi.plugin.demo',
+    id: 'io.github.sadami3066.sora.plugin.demo',
     version: '1.2.3',
     apiLevel: 7,
     minHostVersion: '2.0.0',

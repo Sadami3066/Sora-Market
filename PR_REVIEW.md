@@ -5,7 +5,7 @@
 - [ ] Plugins: the Release tag and asset name follow the convention (`plugins-YYYYMMDD`, with a `-2` suffix for a second release on the same day; asset name `<last id segment>-<version>.ddp`).
 - [ ] Plugins: `entry.version`, `plugin.version` and the version in the asset file name all match.
 - [ ] Plugins: the publisher signature is valid (`META-INF/plugin-signature.json`), `plugin.publisherKeyId` matches `^ed25519:[0-9a-f]{64}$` and equals the `keyId` in the signature.
-- [ ] Plugins: `plugin.apiLevel` is 6; `plugin.minHostVersion` is at least 1.0.4 and not higher than the current host version.
+- [ ] Plugins: `plugin.apiLevel` is 7; `plugin.minHostVersion` is at least 2.0.0 and not higher than the current host version.
 - [ ] Plugins: `plugin.publisherName` is optional; it is the publisher display name and must belong to the same publisher as the signature `publisherKeyId`; when missing, the client falls back to the first 12 characters of the keyId.
 - [ ] Plugins: `plugin.requiredAccess` truthfully states the access tier the plugin needs (`normal`/`adb`/`root`), and plugins that need Root explain why.
 - [ ] Plugins: `plugin.previews` (if present) are 1–6 HTTPS portrait images (9:20) that match the plugin.
