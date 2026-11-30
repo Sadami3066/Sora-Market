@@ -24,19 +24,19 @@
       "Services"
     ]
   },
-  "version": "1.4.1",
+  "version": "0.1.0",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/rail-1.4.1.ddp",
-    "sha256": "b389a774eb97e133805a2ca510d0262ae10565e3c81ade8fd81662f9993766cc",
-    "size": 1145411
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-v0.1.0/rail-0.1.0.ddp",
+    "sha256": "94143f89400efebe08c65558d70519ad04718d12aa09a360a051dac3868ce218",
+    "size": 1145406
   },
   "plugin": {
     "apiLevel": 7,
-    "minHostVersion": "2.0.0",
+    "minHostVersion": "0.1.0",
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "1.4.1"
+    "version": "0.1.0"
   },
   "category": "life"
 }

@@ -26,19 +26,19 @@
       "Weather"
     ]
   },
-  "version": "1.5.5",
+  "version": "0.1.0",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/amap-1.5.5.ddp",
-    "sha256": "b22ae2060f4420c2f34bbd5b0256e502525a89ef0121786edce2378c960854db",
-    "size": 1107477
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-v0.1.0/amap-0.1.0.ddp",
+    "sha256": "d299a90f7cc61ff13057a458bdb6ef3f6c2fe68d8c854dbb805aaaafb531a9fb",
+    "size": 1107469
   },
   "plugin": {
     "apiLevel": 7,
-    "minHostVersion": "2.0.0",
+    "minHostVersion": "0.1.0",
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "1.5.5"
+    "version": "0.1.0"
   },
   "category": "life"
 }

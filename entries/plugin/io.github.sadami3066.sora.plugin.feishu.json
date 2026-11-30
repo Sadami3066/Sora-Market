@@ -26,19 +26,19 @@
       "Meeting"
     ]
   },
-  "version": "2.7.3",
+  "version": "0.1.0",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/feishu-2.7.3.ddp",
-    "sha256": "ff72f18b8ceb9117dca3b7ff233cd01b57e801278328f1d62429f6a3058331a6",
-    "size": 995826
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-v0.1.0/feishu-0.1.0.ddp",
+    "sha256": "24122da630ba6ec295f2ad4cfa0a66075ea6c1c0d3b241977c3dd629425866d2",
+    "size": 995821
   },
   "plugin": {
     "apiLevel": 7,
-    "minHostVersion": "2.0.0",
+    "minHostVersion": "0.1.0",
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "2.7.3"
+    "version": "0.1.0"
   },
   "category": "office"
 }

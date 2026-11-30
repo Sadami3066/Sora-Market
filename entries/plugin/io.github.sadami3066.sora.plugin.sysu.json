@@ -24,19 +24,19 @@
       "Exams"
     ]
   },
-  "version": "2.7.5",
+  "version": "0.1.0",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/sysu-2.7.5.ddp",
-    "sha256": "967f6273a7420ab4a0ca15222c110c85e26f7e5e3bfd1589d906f6b8a1b10d4d",
-    "size": 1027775
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-v0.1.0/sysu-0.1.0.ddp",
+    "sha256": "8b432c27dff4109d0f854fd638a78dedff97aa4c15f92103c3f67a34c93811f2",
+    "size": 1027769
   },
   "plugin": {
     "apiLevel": 7,
-    "minHostVersion": "2.0.0",
+    "minHostVersion": "0.1.0",
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "2.7.5",
+    "version": "0.1.0",
     "previews": [
       "https://raw.githubusercontent.com/Sadami3066/Sora-Market/master/previews/sysu-1.jpg",
       "https://raw.githubusercontent.com/Sadami3066/Sora-Market/master/previews/sysu-2.jpg"

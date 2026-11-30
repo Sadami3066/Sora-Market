@@ -26,19 +26,19 @@
       "Efficiency"
     ]
   },
-  "version": "2.7.6",
+  "version": "0.1.0",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/micloud-2.7.6.ddp",
-    "sha256": "20c588748bd39c758892e7798c91cc2c056b3e58a3e9e1d5d673510df6427554",
-    "size": 1128639
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-v0.1.0/micloud-0.1.0.ddp",
+    "sha256": "e75a609db160086e791c40fc2ea1a98f96eb2cf09d3978e3457fdf0f0518557b",
+    "size": 1128635
   },
   "plugin": {
     "apiLevel": 7,
-    "minHostVersion": "2.0.0",
+    "minHostVersion": "0.1.0",
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "2.7.6"
+    "version": "0.1.0"
   },
   "category": "office"
 }

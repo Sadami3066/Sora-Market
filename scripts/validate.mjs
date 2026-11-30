@@ -21,7 +21,7 @@ const signaturePath = arg('--sig') ?? join(root, 'registry.json.sig')
 const publicKeyPath = arg('--pub') ?? join(root, 'keys/market-public.pem')
 
 const PLUGIN_API_LEVEL = 7
-const MIN_HOST_VERSION = '2.0.0'
+const MIN_HOST_VERSION = '0.1.0'
 
 const errors = []
 const fail = (message) => errors.push(message)

@@ -18,7 +18,7 @@
 
 1. **编写条目清单**：参考 `entries/sample.json`，在 `entries/plugin/`、`entries/skill/` 或 `entries/mcp/` 下新建 JSON：
    - 填写完整的中英双语 `name` / `summary` / `description` / `tags`、全局唯一 `id` 与版本号 `version`；
-   - 插件条目需声明 `plugin.apiLevel = 7`、`plugin.minHostVersion >= "2.0.0"`、`plugin.publisherKeyId`（`ed25519:...`）及插件实际需要的 `plugin.requiredAccess`（`normal` / `adb` / `root`）；
+   - 插件条目需声明 `plugin.apiLevel = 7`、`plugin.minHostVersion >= "0.1.0"`、`plugin.publisherKeyId`（`ed25519:...`）及插件实际需要的 `plugin.requiredAccess`（`normal` / `adb` / `root`）；
    - 将图标放入 `icons/<name>.png`（≤ 128 KB）；插件预览图可放 `previews/`，以 `https://raw.githubusercontent.com/Sadami3066/Sora-Market/master/previews/<file>` 引用。
 2. **填写制品校验值**：为公开可下载的 `.ddp`（≤ 50 MB）或技能 `.zip`（≤ 20 MB）计算 `sha256sum` 与字节 `size`。
 3. **本地校验并提交 PR**：

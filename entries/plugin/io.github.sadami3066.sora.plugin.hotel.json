@@ -26,19 +26,19 @@
       "Services"
     ]
   },
-  "version": "1.4.3",
+  "version": "0.1.0",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/hotel-1.4.3.ddp",
-    "sha256": "abcde42407807a032a8bff28fc679b4ae0dfdf1beb18caf1e3a34d5f427c985f",
-    "size": 1468227
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-v0.1.0/hotel-0.1.0.ddp",
+    "sha256": "cb5180d3cc6daa7af484b9fdcbc3439ae78d43c9105bf58912cc8b1dd4cd75e3",
+    "size": 1468221
   },
   "plugin": {
     "apiLevel": 7,
-    "minHostVersion": "2.0.0",
+    "minHostVersion": "0.1.0",
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "1.4.3"
+    "version": "0.1.0"
   },
   "category": "life"
 }

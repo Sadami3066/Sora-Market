@@ -26,19 +26,19 @@
       "Efficiency"
     ]
   },
-  "version": "0.5.4",
+  "version": "0.1.0",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/wechat-0.5.4.ddp",
-    "sha256": "8c2e88d6c3e33eb2bec495b388fe6cb1022c34d8454febb30bec2035f7de23c6",
-    "size": 895812
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-v0.1.0/wechat-0.1.0.ddp",
+    "sha256": "48becc091bf702a5448f36026eb71321d3842bd09cc53554563fa887a41af915",
+    "size": 895804
   },
   "plugin": {
     "apiLevel": 7,
-    "minHostVersion": "2.0.0",
+    "minHostVersion": "0.1.0",
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "root",
-    "version": "0.5.4"
+    "version": "0.1.0"
   },
   "category": "office"
 }

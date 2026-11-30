@@ -26,19 +26,19 @@
       "Services"
     ]
   },
-  "version": "1.3.3",
+  "version": "0.1.0",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/ride-1.3.3.ddp",
-    "sha256": "491290c4b4e21a9a1f261d4a0264af184793ba5839abc8ea2b80a9632cf55c24",
-    "size": 1017290
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-v0.1.0/ride-0.1.0.ddp",
+    "sha256": "fef6d88e947b7e7ff4977f57312f212cadd96625761ef8b4c7107335931eb380",
+    "size": 1017285
   },
   "plugin": {
     "apiLevel": 7,
-    "minHostVersion": "2.0.0",
+    "minHostVersion": "0.1.0",
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "1.3.3"
+    "version": "0.1.0"
   },
   "category": "life"
 }

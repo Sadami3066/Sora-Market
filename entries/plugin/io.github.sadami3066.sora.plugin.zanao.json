@@ -26,19 +26,19 @@
       "Services"
     ]
   },
-  "version": "1.0.20",
+  "version": "0.1.0",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/zanao-1.0.20.ddp",
-    "sha256": "b6781dddd8b80896dc1361bf571a1da4d6676e8563fdb43c77352273e6ad6d43",
-    "size": 1733759
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-v0.1.0/zanao-0.1.0.ddp",
+    "sha256": "41bd3bc592ddb5f78fc5ca7a582849483f3e18f5f75eaa6510ea77ead08303db",
+    "size": 1733753
   },
   "plugin": {
     "apiLevel": 7,
-    "minHostVersion": "2.0.0",
+    "minHostVersion": "0.1.0",
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "1.0.20"
+    "version": "0.1.0"
   },
   "category": "life"
 }

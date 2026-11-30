@@ -18,7 +18,7 @@ Requirements: Node.js ≥ 22 and `git` (no third-party npm packages).
 
 1. **Create an entry manifest** under `entries/plugin/`, `entries/skill/`, or `entries/mcp/` (start from `entries/sample.json`):
    - Fill in bilingual `name`, `summary`, `description`, and `tags` (`zh` & `en`), plus a unique `id` and semver `version`.
-   - For plugins, declare `plugin.apiLevel = 7`, `plugin.minHostVersion >= "2.0.0"`, `plugin.publisherKeyId` (`ed25519:...`), and the access tier the plugin actually needs in `plugin.requiredAccess` (`normal` | `adb` | `root`).
+   - For plugins, declare `plugin.apiLevel = 7`, `plugin.minHostVersion >= "0.1.0"`, `plugin.publisherKeyId` (`ed25519:...`), and the access tier the plugin actually needs in `plugin.requiredAccess` (`normal` | `adb` | `root`).
    - Put the icon at `icons/<name>.png` (≤ 128 KB); optional plugin previews go in `previews/` and are referenced as `https://raw.githubusercontent.com/Sadami3066/Sora-Market/master/previews/<file>`.
 2. **Attach artifact checksums** — compute `sha256sum` and the byte `size` of the public `.ddp` (≤ 50 MB) or skill `.zip` (≤ 20 MB).
 3. **Validate locally and open a PR**:

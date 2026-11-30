@@ -26,19 +26,19 @@
       "Email"
     ]
   },
-  "version": "2.6.4",
+  "version": "0.1.0",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/wecom-2.6.4.ddp",
-    "sha256": "110b66c8a2f0323c372a2cdb83916a450b4c3b6b45dc7c9e9ca366ba4f06ecfa",
-    "size": 1031992
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-v0.1.0/wecom-0.1.0.ddp",
+    "sha256": "38003a3096f1dd792133432a91a2b9bdea2580bc462bf76b41ab5a24f0c8a0ef",
+    "size": 1031988
   },
   "plugin": {
     "apiLevel": 7,
-    "minHostVersion": "2.0.0",
+    "minHostVersion": "0.1.0",
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "2.6.4"
+    "version": "0.1.0"
   },
   "category": "office"
 }

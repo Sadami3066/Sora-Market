@@ -26,19 +26,19 @@
       "Efficiency"
     ]
   },
-  "version": "1.6.4",
+  "version": "0.1.0",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/mail-1.6.4.ddp",
-    "sha256": "d83e5ff1eb75120754f59ba7c058202b32e2a23f847a05dda7ffad995120b2e8",
-    "size": 1828878
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-v0.1.0/mail-0.1.0.ddp",
+    "sha256": "5cb211cfaed1e245b2f4acb2a99ad80a77ec922f6f20ca0c771d66fe4c30adc8",
+    "size": 1828873
   },
   "plugin": {
     "apiLevel": 7,
-    "minHostVersion": "2.0.0",
+    "minHostVersion": "0.1.0",
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "1.6.4"
+    "version": "0.1.0"
   },
   "category": "office"
 }
