@@ -1,9 +1,9 @@
 {
   "type": "plugin",
-  "id": "io.github.whywood.superpi.plugin.micloud",
+  "id": "io.github.sadami3066.sora.plugin.micloud",
   "name": {
     "zh": "小米云服务",
-    "en": "Mi Cloud"
+    "en": "Xiaomi Cloud"
   },
   "summary": {
     "zh": "读取小米云服务中的笔记、待办、相册、短信、联系人与录音",
@@ -26,11 +26,11 @@
       "Efficiency"
     ]
   },
-  "version": "2.7.5",
+  "version": "2.7.6",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261125/micloud-2.7.5.ddp",
-    "sha256": "00fcbb7a4dcd7e02ccfd159c13f68129e1f418d2b8a31c22d9c8cd715525423a",
-    "size": 1128197
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/micloud-2.7.6.ddp",
+    "sha256": "20c588748bd39c758892e7798c91cc2c056b3e58a3e9e1d5d673510df6427554",
+    "size": 1128639
   },
   "plugin": {
     "apiLevel": 7,
@@ -38,7 +38,7 @@
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "2.7.5"
+    "version": "2.7.6"
   },
   "category": "office"
 }

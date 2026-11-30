@@ -1,0 +1,44 @@
+{
+  "type": "plugin",
+  "id": "io.github.sadami3066.sora.plugin.amap",
+  "name": {
+    "zh": "高德地图",
+    "en": "Amap Maps"
+  },
+  "summary": {
+    "zh": "在对话里查地点、路线和天气，在高德地图里出发",
+    "en": "Search places, plan routes and check weather in chat, then continue in Amap Maps"
+  },
+  "description": {
+    "zh": "搜索地点、查看周边、把坐标还原成地址、规划驾车/公交/步行/骑行路线和查询天气，结果以卡片展示；点卡片可在高德地图里查看与导航。高德地图服务凭证只保存在本机，导航和打车在高德地图内完成。",
+    "en": "Search places, explore nearby spots, turn coordinates into addresses, plan driving, transit, walking and cycling routes, and check weather. Results appear as cards you can open in Amap Maps. The Amap credential stays on this device; navigation and rides happen inside Amap Maps."
+  },
+  "icon": "icons/amap.png",
+  "tags": {
+    "zh": [
+      "地图",
+      "出行",
+      "天气"
+    ],
+    "en": [
+      "Maps",
+      "Travel",
+      "Weather"
+    ]
+  },
+  "version": "1.5.5",
+  "artifact": {
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/amap-1.5.5.ddp",
+    "sha256": "b22ae2060f4420c2f34bbd5b0256e502525a89ef0121786edce2378c960854db",
+    "size": 1107477
+  },
+  "plugin": {
+    "apiLevel": 7,
+    "minHostVersion": "2.0.0",
+    "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
+    "publisherName": "milous",
+    "requiredAccess": "normal",
+    "version": "1.5.5"
+  },
+  "category": "life"
+}

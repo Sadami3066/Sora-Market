@@ -1,6 +1,6 @@
 {
   "type": "plugin",
-  "id": "io.github.whywood.superpi.plugin.zanao",
+  "id": "io.github.sadami3066.sora.plugin.zanao",
   "name": {
     "zh": "校园集市",
     "en": "Campus Market"
@@ -10,8 +10,8 @@
     "en": "Zanao market with author profiles and history search"
   },
   "description": {
-    "zh": "内置 Token 捕捉器与离线签名 CLI，可浏览、发帖（支持图片），并支持查看帖子/评论的作者资料、按昵称或头像检索历史帖子。",
-    "en": "Bundled token catcher and offline-signing CLI: browse, post with images, view post/comment author profiles, and search history by nickname or avatar."
+    "zh": "内置登录助手，可浏览、发帖，并支持查看帖子与评论的作者资料、按昵称或头像检索历史帖子。",
+    "en": "Bundled sign-in helper: browse and post, view author profiles for posts and comments, and search history by nickname or avatar."
   },
   "icon": "icons/zanao.png",
   "tags": {
@@ -26,11 +26,11 @@
       "Services"
     ]
   },
-  "version": "1.0.19",
+  "version": "1.0.20",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261125/zanao-1.0.19.ddp",
-    "sha256": "0f81d64798954f4cb8919ba68d5ceec997b00324233b5cf5bbbebbe2e3025d78",
-    "size": 1730763
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/zanao-1.0.20.ddp",
+    "sha256": "b6781dddd8b80896dc1361bf571a1da4d6676e8563fdb43c77352273e6ad6d43",
+    "size": 1733759
   },
   "plugin": {
     "apiLevel": 7,
@@ -38,7 +38,7 @@
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "1.0.19"
+    "version": "1.0.20"
   },
   "category": "life"
 }

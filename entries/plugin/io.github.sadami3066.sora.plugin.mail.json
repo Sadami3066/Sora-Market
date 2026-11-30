@@ -1,13 +1,13 @@
 {
   "type": "plugin",
-  "id": "io.github.whywood.superpi.plugin.mail",
+  "id": "io.github.sadami3066.sora.plugin.mail",
   "name": {
     "zh": "邮箱",
     "en": "Mail"
   },
   "summary": {
-    "zh": "接入 IMAP/SMTP 邮箱，让 PI 读信、找邮件、起草与发送",
-    "en": "Connect IMAP/SMTP mailboxes so PI can read, search, draft and send"
+    "zh": "接入 IMAP/SMTP 邮箱，让 Sora 读信、找邮件、起草与发送",
+    "en": "Connect IMAP/SMTP mailboxes so Sora can read, search, draft and send"
   },
   "description": {
     "zh": "用授权码或应用专用密码接入 QQ、163、126、腾讯企业邮、阿里云邮箱、Gmail、iCloud、Fastmail、Yahoo、Zoho 与自定义 IMAP/SMTP 邮箱。插件提供邮件列表、会话阅读、写信与账户管理，并让 Agent 搜索、阅读、归档邮件、起草回复；你明确要求时可以让 Agent 直接发送。",
@@ -26,11 +26,11 @@
       "Efficiency"
     ]
   },
-  "version": "1.6.3",
+  "version": "1.6.4",
   "artifact": {
-    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261125/mail-1.6.3.ddp",
-    "sha256": "9571584534842712cf7550fab25353329508b48dcf4a204356d269739726c57a",
-    "size": 1824230
+    "url": "https://github.com/Sadami3066/Sora-Market/releases/download/plugins-20261130/mail-1.6.4.ddp",
+    "sha256": "d83e5ff1eb75120754f59ba7c058202b32e2a23f847a05dda7ffad995120b2e8",
+    "size": 1828878
   },
   "plugin": {
     "apiLevel": 7,
@@ -38,7 +38,7 @@
     "publisherKeyId": "ed25519:cb08701a59d66606aa5cf461d1c865e3787dbf571ef53b2cd2c3d750a6b53ee2",
     "publisherName": "milous",
     "requiredAccess": "normal",
-    "version": "1.6.3"
+    "version": "1.6.4"
   },
   "category": "office"
 }
